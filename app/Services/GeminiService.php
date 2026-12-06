@@ -16,7 +16,7 @@ class GeminiService
             throw new RuntimeException('Gemini API key is missing.');
         }
 
-        $response = Http::timeout(60)
+        $response = Http::timeout(120)
             ->withHeaders([
                 'x-goog-api-key' => $apiKey,
             ])
